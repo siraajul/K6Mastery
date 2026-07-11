@@ -1,0 +1,7 @@
+# k6 generated HTML reports
+Reports/
+
+# OS / editor cruft
+.DS_Store
+*.log
+node_modules/
